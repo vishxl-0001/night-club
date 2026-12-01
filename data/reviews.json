@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "author": "Carlos & Elena M.",
+    "badge": "Pareja Verificada • Local Guide",
+    "rating": 5,
+    "date": "Hace 2 semanas",
+    "comment": "Fuimos mi pareja y yo con bastantes dudas al ser nuestra primera vez en un club liberal, y la experiencia superó todas nuestras expectativas. Desde la puerta el trato del equipo fue de diez, con una educación exquisita que te hace sentir seguro y como en casa al instante. Las instalaciones son una auténtica maravilla: el jacuzzi climatizado es espectacular y la zona lounge tiene una música y una iluminación tenue perfecta. Repetiremos sin duda.",
+    "highlights": ["Instalaciones impecables", "Trato muy cercano", "Jacuzzi de lujo"]
+  },
+  {
+    "id": 2,
+    "author": "Raúl Gómez S.",
+    "badge": "Visitante Habitual",
+    "rating": 5,
+    "date": "Hace 1 mes",
+    "comment": "El mejor club liberal del sur de Madrid con muchísima diferencia. Instalaciones super amplias, cuidadas hasta el más mínimo detalle y con una limpieza que se agradece enormemente. El respeto entre la gente es total y el código de vestimenta hace que el ambiente sea muy elegante y glamuroso. Las copas son de primeras marcas y el precio es muy acorde a la calidad VIP.",
+    "highlights": ["Ambiente selecto", "Higiene 10/10", "Copas primeras marcas"]
+  },
+  {
+    "id": 3,
+    "author": "Laura & David V.",
+    "badge": "Pareja VIP",
+    "rating": 5,
+    "date": "Hace 3 semanas",
+    "comment": "Un oasis de elegancia y libertad. La discreción es absoluta, la zona de spa y piscina climatizada es el mejor rincón para romper el hielo y charlar tranquilamente con otras parejas. La música crea una atmósfera envolvente sin resultar molesta para mantener una conversación. Los dueños y el personal son puro cariño.",
+    "highlights": ["Piscina climatizada", "Máxima discreción", "Atmósfera mágica"]
+  },
+  {
+    "id": 4,
+    "author": "Sergio T.",
+    "badge": "Local Guide • 48 reseñas",
+    "rating": 5,
+    "date": "Hace 2 meses",
+    "comment": "Local con un diseño y una distribución brillante. La zona de fumadores exterior está perfectamente aclimatada y ambientada, nada de los típicos rincones descuidados de otros locales. Salas temáticas privadas y zonas comunes muy bien diferenciadas. La seguridad y el control en la entrada son rigurosos, lo que garantiza que solo haya gente educada y con buen rollo.",
+    "highlights": ["Seguridad y filtro", "Terraza climatizada", "Salas temáticas"]
+  },
+  {
+    "id": 5,
+    "author": "Marta & Javier R.",
+    "badge": "Pareja Socio Bakanal",
+    "rating": 5,
+    "date": "Hace 1 mes",
+    "comment": "Bakanal es ya nuestra segunda casa para los fines de semana. Las fiestas temáticas de los sábados son divertidísimas y con un ambientazo inmejorable. Lo que más valoramos es el respeto mutuo inquebrantable: un 'no' siempre es un 'no' con una sonrisa. Las instalaciones son preciosas y muy acogedoras.",
+    "highlights": ["Respeto absoluto", "Fiestas temáticas", "Ambiente inmejorable"]
+  },
+  {
+    "id": 6,
+    "author": "Beatriz F.",
+    "badge": "Chica Sola • Verificada",
+    "rating": 5,
+    "date": "Hace 3 semanas",
+    "comment": "Como chica que asiste sola a este tipo de locales, la seguridad y el respeto son mi prioridad número uno. En Bakanal me siento 100% protegida, valorada y cómoda en todo momento. El personal de barra y de seguridad está atento a cada detalle sin ser invasivo. El club es precioso y desprende un encanto único.",
+    "highlights": ["Seguridad para chicas", "Atención exquisita", "Glamour y confort"]
+  }
+]

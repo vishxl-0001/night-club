@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Pulsing aura ring -->
+  <circle cx="50" cy="50" r="42" fill="none" stroke="#ff2a85" stroke-width="2" opacity="0.6">
+    <animate attributeName="r" values="38;46;38" dur="2.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Outer gold ornate ring -->
+  <circle cx="50" cy="50" r="38" fill="#150822" stroke="#d4af37" stroke-width="2.5"/>
+
+  <!-- Masquerade character face 2D Cute Seductive Art -->
+  <!-- Cute cat ears/mask tips -->
+  <polygon points="26,38 32,18 42,32" fill="#d4af37"/>
+  <polygon points="74,38 68,18 58,32" fill="#d4af37"/>
+  <polygon points="30,35 34,22 40,32" fill="#ff2a85"/>
+  <polygon points="70,35 66,22 60,32" fill="#ff2a85"/>
+
+  <!-- Cute Seductive Mask -->
+  <path d="M 22 48 C 30 36, 44 40, 50 46 C 56 40, 70 36, 78 48 C 74 65, 58 72, 50 64 C 42 72, 26 65, 22 48 Z" fill="#2d083e" stroke="#ffd700" stroke-width="2"/>
+  
+  <!-- Seductive glowing eye slits -->
+  <ellipse cx="36" cy="50" rx="6" ry="3.5" fill="#ff2a85" transform="rotate(-10 36 50)"/>
+  <circle cx="37" cy="49" r="1.5" fill="#ffffff"/>
+  
+  <ellipse cx="64" cy="50" rx="6" ry="3.5" fill="#ff2a85" transform="rotate(10 64 50)"/>
+  <circle cx="63" cy="49" r="1.5" fill="#ffffff"/>
+
+  <!-- Diamond jewel on forehead -->
+  <polygon points="50,38 54,43 50,48 46,43" fill="#00f0ff"/>
+
+  <!-- Cute sly smile below mask -->
+  <path d="M 44 72 Q 50 78 56 72" stroke="#ff2a85" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Sparkles -->
+  <polygon points="50,14 52,19 57,21 52,23 50,28 48,23 43,21 48,19" fill="#ffd700"/>
+</svg>

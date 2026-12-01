@@ -1,0 +1,153 @@
+{
+  "business": "Bakanal Swinger - Club Liberal Exclusivo Madrid",
+  "address": "Av. de la Industria, 50, 28970 Humanes de Madrid, Madrid",
+  "coordinates": "40.2719736,-3.8235786",
+  "video": {
+    "url": "assets/videos/bakanal-tour.mp4",
+    "poster": "assets/images/real/video-poster.jpg",
+    "duration": "0:16",
+    "caption": "Recorrido en directo por el ambiente nocturno de Bakanal Swinger"
+  },
+  "featured": {
+    "hero": "assets/images/featured/hero-main.jpg",
+    "spa": "assets/images/featured/facility-spa.jpg",
+    "suites": "assets/images/featured/facility-suites.jpg",
+    "bar": "assets/images/featured/facility-bar.jpg",
+    "terrace": "assets/images/featured/facility-terrace.jpg",
+    "location": "assets/images/featured/location-exterior.jpg"
+  },
+  "gallery": [
+    {
+      "src": "assets/images/gallery/lounge-panoramica.jpg",
+      "category": "lounge",
+      "label": "Lounge & Barra",
+      "caption": "Vista panorámica de la zona Lounge VIP y barra central BK"
+    },
+    {
+      "src": "assets/images/gallery/barra-principal.jpg",
+      "category": "lounge",
+      "label": "Lounge & Barra",
+      "caption": "Barra principal iluminada con neón violeta y destilados premium"
+    },
+    {
+      "src": "assets/images/gallery/jacuzzi-cascada.jpg",
+      "category": "spa",
+      "label": "Spa & Jacuzzi",
+      "caption": "Jacuzzi climatizado con cascada de agua e iluminación ambiental"
+    },
+    {
+      "src": "assets/images/gallery/suite-damasco.jpg",
+      "category": "suites",
+      "label": "Suites Privadas",
+      "caption": "Salón privado con paredes damasco carmesí y sofás de terciopelo"
+    },
+    {
+      "src": "assets/images/gallery/fachada-nocturna.jpg",
+      "category": "exterior",
+      "label": "Terraza & Exterior",
+      "caption": "Fachada nocturna iluminada de Bakanal Swinger con parking en puerta"
+    },
+    {
+      "src": "assets/images/gallery/spa-azul.jpg",
+      "category": "spa",
+      "label": "Spa & Jacuzzi",
+      "caption": "Zona de aguas y piscina climatizada en ambiente azul profundo"
+    },
+    {
+      "src": "assets/images/gallery/camas-cortinas.jpg",
+      "category": "suites",
+      "label": "Suites Privadas",
+      "caption": "Camas reservadas con cortinas de terciopelo rojo para máxima privacidad"
+    },
+    {
+      "src": "assets/images/gallery/barra-reservados.jpg",
+      "category": "lounge",
+      "label": "Lounge & Barra",
+      "caption": "Perspectiva nocturna entre la barra central y los reservados VIP"
+    },
+    {
+      "src": "assets/images/gallery/terraza-exterior.jpg",
+      "category": "exterior",
+      "label": "Terraza & Exterior",
+      "caption": "Fachada oficial y terraza exterior privada para fumadores"
+    },
+    {
+      "src": "assets/images/gallery/sofas-vip.jpg",
+      "category": "lounge",
+      "label": "Lounge & Barra",
+      "caption": "Reservados de sofás curvos y mesas iluminadas en zona azul"
+    },
+    {
+      "src": "assets/images/gallery/pasillo-neon.jpg",
+      "category": "lounge",
+      "label": "Lounge & Barra",
+      "caption": "Acceso al lounge principal bajo arcadas de neón"
+    },
+    {
+      "src": "assets/images/gallery/cama-carmesi.jpg",
+      "category": "suites",
+      "label": "Suites Privadas",
+      "caption": "Sala íntima acolchada con iluminación ambiental roja"
+    },
+    {
+      "src": "assets/images/gallery/pasillo-privado.jpg",
+      "category": "suites",
+      "label": "Suites Privadas",
+      "caption": "Corredor de acceso a las salas privadas y zona íntima"
+    },
+    {
+      "src": "assets/images/gallery/suite-tematica-cruz.jpg",
+      "category": "suites",
+      "label": "Suites Privadas",
+      "caption": "Suite temática privada equipada con aspa y cama king"
+    },
+    {
+      "src": "assets/images/gallery/sala-columpio.jpg",
+      "category": "suites",
+      "label": "Suites Privadas",
+      "caption": "Zona temática con columpio y sillón ergonómico"
+    },
+    {
+      "src": "assets/images/gallery/salon-carmesi.jpg",
+      "category": "suites",
+      "label": "Suites Privadas",
+      "caption": "Rincón reservado de la suite principal en tonos rubí"
+    },
+    {
+      "src": "assets/images/gallery/rincon-tematico.jpg",
+      "category": "suites",
+      "label": "Suites Privadas",
+      "caption": "Espacio temático privado con iluminación tenue"
+    },
+    {
+      "src": "assets/images/gallery/detalle-tematico.jpg",
+      "category": "suites",
+      "label": "Suites Privadas",
+      "caption": "Detalle de equipamiento en salas temáticas privadas"
+    },
+    {
+      "src": "assets/images/gallery/zona-transicion.jpg",
+      "category": "lounge",
+      "label": "Lounge & Barra",
+      "caption": "Zona intermedia con mesas auxiliares hacia las salas privadas"
+    },
+    {
+      "src": "assets/images/gallery/taquillas-vestuarios.jpg",
+      "category": "spa",
+      "label": "Spa & Jacuzzi",
+      "caption": "Vestuario equipado con taquillas privadas individuales"
+    },
+    {
+      "src": "assets/images/gallery/escalinata-club.jpg",
+      "category": "exterior",
+      "label": "Terraza & Exterior",
+      "caption": "Escalinata de entrada con iluminación de bienvenida"
+    },
+    {
+      "src": "assets/images/gallery/aseos-diseno.jpg",
+      "category": "spa",
+      "label": "Spa & Jacuzzi",
+      "caption": "Aseos de diseño cuidados hasta el último detalle"
+    }
+  ]
+}
